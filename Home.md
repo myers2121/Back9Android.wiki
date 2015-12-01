@@ -8,10 +8,10 @@
 * [Profile](https://github.com/myers2121/Back9Android/wiki/Profile-Page)
 * [Social](https://github.com/myers2121/Back9Android/wiki/Rankings-Page)
 * [Ranking](https://github.com/myers2121/Back9Android/wiki/Social-Page)
-* [About] 
-* [Help] 
-* [Register] 
-* [Sign In] 
-* [Forgot Password] 
-* [Game-in-progress Pages] (Current hole info)
-* [Course pages] 
+* [About](https://github.com/myers2121/Back9Android/wiki/About-Page)
+* [Help](https://github.com/myers2121/Back9Android/wiki/Help-Page)
+* [Register](https://github.com/myers2121/Back9Android/wiki/Register-Page)
+* [Sign In](https://github.com/myers2121/Back9Android/wiki/Sign-In-Page)
+* [Forgot Password](https://github.com/myers2121/Back9Android/wiki/Forgot-Password-Page)
+* [Game-in-progress Pages](https://github.com/myers2121/Back9Android/wiki/Game-in-Progress-Page) (Current hole info)
+* [Course pages](https://github.com/myers2121/Back9Android/wiki/Course-Page)
