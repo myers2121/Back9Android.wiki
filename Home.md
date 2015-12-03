@@ -13,5 +13,5 @@
 * [Register](https://github.com/myers2121/Back9Android/wiki/Register-Page)
 * [Sign In](https://github.com/myers2121/Back9Android/wiki/Sign-In-Page)
 * [Forgot Password](https://github.com/myers2121/Back9Android/wiki/Forgot-Password-Page)
-* [Game-in-progress Pages (Current hole info)](https://github.com/myers2121/Back9Android/wiki/Game-in-Progress-Page)
+* [Current Round](https://github.com/myers2121/Back9Android/wiki/Current-Round-Page)
 * [Course pages](https://github.com/myers2121/Back9Android/wiki/Course-Page)
