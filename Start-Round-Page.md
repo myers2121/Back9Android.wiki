@@ -1,3 +1,3 @@
 # Start Round Page
 ## Page Description
-Shows the direction and distance to the hole from current location. Meant to be used at tee at start of each round.
+The **Start Round Page** shows the direction and distance to the hole from current location. It's meant to be used at the tee at the start of each round.
