@@ -16,4 +16,4 @@
 * [Sign In](https://github.com/myers2121/Back9Android/wiki/Sign-In-Page)
 * [Forgot Password](https://github.com/myers2121/Back9Android/wiki/Forgot-Password-Page)
 * [Current Round](https://github.com/myers2121/Back9Android/wiki/Current-Round-Page)
-* [Course pages](https://github.com/myers2121/Back9Android/wiki/Course-Page)
+* [Start Round](https://github.com/myers2121/Back9Android/wiki/Start-Round-Page)
